@@ -1,0 +1,22 @@
+المجلدات:
+site      : موقعك الكامل مع أزرار التواصل (ارفع محتوياته إلى GitHub)
+platform  : نسخة بدون أي وسيلة تواصل أو روابط منصات (للعرض داخل المنصات)
+laravel   : ملفات نسخة Laravel
+
+النشر على GitHub Pages:
+1. أنشئ حسابا في github.com ثم مستودعا عاما باسم portfolio
+2. Add file ثم Upload files، واسحب محتويات مجلد site (وليس المجلد نفسه)
+3. Settings ثم Pages ثم Deploy from a branch ثم main ثم Save
+4. بعد دقائق رابطك: https://اسم_حسابك.github.io/portfolio/
+
+تعديل بياناتك: js/contacts.js للروابط، و js/works.js للاسم والأعمال.
+
+تشغيل Laravel (يحتاج PHP و Composer):
+composer create-project laravel/laravel myportfolio
+انسخ محتويات مجلد laravel فوق مجلد المشروع ووافق على الاستبدال
+php artisan migrate
+php artisan storage:link
+php artisan admin:create
+php artisan serve
+لوحة التحكم: أضف /login إلى رابط الموقع
+عند النشر على استضافة: APP_ENV=production و APP_DEBUG=false وفعل HTTPS

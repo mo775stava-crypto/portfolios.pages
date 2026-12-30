@@ -1,0 +1,37 @@
+:root{--bg:#eef4f3;--card:#fff;--ink:#12292b;--main:#0f5c5e;--rose:#b83b62;--gold:#e8b04a;--head:'Aref Ruqaa','Traditional Arabic',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 1.06rem/1.9 'IBM Plex Sans Arabic',Tahoma,sans-serif;background:var(--bg);color:var(--ink)}
+[hidden]{display:none!important}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--head);line-height:1.5}
+h1{font-size:clamp(2rem,5vw,3.3rem)}
+h2{font-size:2.2rem;margin-bottom:24px;color:var(--main)}
+h3{font-size:1.6rem;margin:8px 0}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;padding:12px 5%;background:var(--main);color:#fff}
+nav{display:flex;gap:20px}
+main{max-width:1100px;margin:auto;padding:0 20px}
+section{padding:56px 0;scroll-margin-top:60px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.btn{display:inline-block;margin-top:16px;padding:10px 26px;border-radius:8px;background:var(--rose);color:#fff;border:2px solid transparent;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.skill{display:grid;grid-template-columns:2fr 3fr;gap:28px;align-items:center;background:var(--card);padding:24px;margin-bottom:28px;border-radius:18px;border-inline-start:10px solid var(--main)}
+.skill ul{padding-inline-start:22px}
+.auto{border-color:var(--gold)}.auto img{order:2}.auto{grid-template-columns:3fr 2fr}
+.audio{border-color:var(--rose)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.work{background:var(--card);border-radius:14px;overflow:hidden}
+.work img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.work div{padding:14px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.wa{background:#12733f}.tg{background:#17719c}.ig{background:#a42f79}
+.line{background:var(--card);color:var(--main);border-color:var(--main)}
+footer{text-align:center;padding:24px;background:var(--ink);color:#fff}
+@media(max-width:760px){.hero,.skill,.auto{grid-template-columns:1fr}.auto img{order:0}.row .btn{flex:1 1 140px;text-align:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.form{display:grid;gap:12px;max-width:520px}
+.form input,.form textarea{display:block;width:100%;font:inherit;padding:8px;border:1px solid var(--main);border-radius:8px}
+details{padding:14px;margin-bottom:12px}
+button.btn{cursor:pointer;font:inherit}
